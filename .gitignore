@@ -1,0 +1,13 @@
+.gradle/
+build/
+.gradle/
+out/
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+*.jar
+*.war
+*.ear
+.DS_Store
